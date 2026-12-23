@@ -473,7 +473,7 @@ class StarMeldApp {
             card.className = 'custom-pack-card';
             card.innerHTML = `
                 <div class="pack-info">
-                    <div class="pack-name">${pack.name}</div>
+                    <div class="pack-name">${this.escapeHtml(pack.name)}</div>
                     <div class="pack-stats">${statsText}</div>
                 </div>
                 <button class="set-default-btn" data-id="${id}">Set as Default</button>
